@@ -68,6 +68,3 @@ Building should be self explanatory for anyone familiar with MSVC++.  Two config
 ### Linux
 
 There is a _makefile_ and a _makfile.inc_ included in the repository.  These are set up to use the GNU toolchain.  Just type _make_ to build and _make clean_ to clean.  Compiling and liking should complete without any warnings (unless you're building an older version of wxWidgets with a newer compiler, in which case you might get many warnings about unused typedefs within wx headers).  By default, the object files will be put in _.obj/_ and the binary will be put in _bin/_.
-
-In order to execute VVASE on my system, I had to edit my ~/.bashrc file to include the following:
-`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib`
