@@ -1,6 +1,6 @@
 Welcome to the VVASE wiki!
 
-User documentation is provided in the PDF user manual.
+User documentation is provided in the [PDF user manual](https://github.com/KerryL/VVASE/blob/master/manual/vvase%20manual.pdf).
 
 This page contains instructions for building VVASE from source.
 
