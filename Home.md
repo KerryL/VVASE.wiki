@@ -5,7 +5,7 @@ User documentation is provided in the [PDF user manual](https://github.com/Kerry
 This page contains instructions for building VVASE from source.
 
 ## Prerequisites
-VVASE depends on three different 3rd party libraries:
+VVASE depends on these 3rd party libraries:
 * [wxWidgets](http://www.wxwidgets.org/) (v3.1.0)
 * [FTGL](https://sourceforge.net/projects/ftgl/) (v2.1.3 or newer)
 * [FreeType2](http://sourceforge.net/projects/freetype/files/freetype2/) (currently using v2.4.10, anything in the 2.4 series should be OK)
