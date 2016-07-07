@@ -36,7 +36,7 @@ With recent versions of Ubuntu, I haven't had much luck with the pre-built packa
 
 1.  Install FreeType2, GLEW and OpenGL headers
 
-   `$ sudo apt-get install libfreetype6 libfreetype6-dev mesa-common-dev libglu1-mesa-dev libglew-dev`
+   `$ sudo apt-get install libfreetype6 libfreetype6-dev mesa-common-dev libglu1-mesa-dev libftgl-dev libglew-dev`
 
 2. Download the [source tarball here](http://wxwidgets.org/downloads/)
 
