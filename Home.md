@@ -13,7 +13,7 @@ VVASE depends on these 3rd party libraries:
 
 ### Windows
 
-Download from above links and build from source.  I used dynamic libraries for Debug configuration and static libraries for the Release configuration.  Also, I used static linking (/MT flag) to the MSVC++ runtime libraries, too, which is not the default setting for any of the 3rd part libraries.  You'll need to change this when building the libraries, or you can leave the libraries alone and change this within the DataPlotter project.  The advantage of static linking is that the users don't need to install MSVC++ redistributable packages (so you can run it off of a thumb drive, for example).
+Download from above links and build from source.  I used dynamic libraries for Debug configuration and static libraries for the Release configuration.  Also, I used static linking (/MT flag) to the MSVC++ runtime libraries, too, which is not the default setting for any of the 3rd part libraries.  You'll need to change this when building the libraries, or you can leave the libraries alone and change this within the VVASE project.  The advantage of static linking is that the users don't need to install MSVC++ redistributable packages (so you can run it off of a thumb drive, for example).
 
 TODO:  Add step-by-step instructions
 
