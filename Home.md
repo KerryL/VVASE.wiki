@@ -53,6 +53,11 @@ $ make
 $ sudo make install
 ```
 
+You may or may not also need to do the following in order to get built applications to locate the shared libraries:
+```
+$ sudo ldconfig
+```
+
 ### Mac
 Currently not supported - but it might not take much to get it working!  If you're interested in porting to Mac, let me know.
 
